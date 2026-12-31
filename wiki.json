@@ -1,7 +1,8 @@
 {
 "made":"2026-12-31",
-"version":"278",
+"version":"283",
 "news":[
+{"date":"2026-12-31","title":"The wiki in the game, and a quicker start","points":["The wiki has its own site and a button in the game: beside your purse, in the menu, or F6.","The world opens in a little more than half the time.","Towns ask less of the processor: people behind your back, the tutorial and the windows no longer work for nothing."]},
 {"date":"2026-12-31","title":"Things in the hand, a living fire and this wiki","points":["Everything you hold in your hand is now a real thing with its own shape: food, dishes, bottles, tools, treasure, weapons and armour.","Campfires burn with real flames, sparks and a restless light, in the world and in the hand.","The hero in the Item Box is painted 30 times a second instead of in every picture.","The greeting in the chat names the place where a hero really arrives.","The Medium glass of the windows is lighter for the graphics card.","Heroes no longer stop in the middle of a stride.","The arrow of the tutorial no longer looks like a hole in the trees when its goal is far away."]},
 {"date":"2026-12-31","title":"Riding with one click, liquid glass","points":["Click on a companion that can carry you to ride it. No menu needed.","Getting off is a jump to the side of the animal, and the hero stands normally at once.","All windows, buttons and bars are made of one dark glass that bends the picture behind it. Settings → Screen → Glass has three strengths.","All monsters have new bodies, heads and faces.","Ultra graphics are prettier than High and run smoothly."]},
 {"date":"2026-12-30","title":"The great city and the lands","points":["Aurelia is many times bigger, with a palace, gardens and the Crown Quarter for heroes from level 80.","All towns have shapes of their own, more people and more quests.","Rain, snow, ash and drifting leaves, each land with its own air.","One fight on every floor of the Endless Tower."]}
@@ -1002,6 +1003,7 @@
 ["Enter","Chat"],
 ["V (hold)","Voice chat"],
 ["F5","Dances & gestures"],
+["F6","The wiki of the game, in your browser"],
 ["Right click (hold)","Look around: the view turns, your hero does not"],
 ["+ / −","Zoom the round map"],
 ["F1","Guide & controls"],
