@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Otherworld Merchant wiki</title>
+<meta name="claude:search" content="The wiki and guidebook of the game Otherworld Merchant: The Wandering Chef. Look up creatures, recipes, items, equipment, classes, skills, quests, people, dungeons, events, keys and commands, or search everything at once. An illustrated game encyclopedia with a world map, with the look of the game's own windows: dark glass with golden edges over its landscapes, made from the data of the game.">
+<meta property="og:title" content="Otherworld Merchant wiki">
+<meta property="og:description" content="Creatures, recipes, items, quests and everything else about The Wandering Chef.">
+<meta property="og:image" content="aurelia.webp">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600;700&display=swap">
+<meta name="theme-color" content="#0b1020">
+<style>
+:root{--ink:#f4f1ea;--dim:#aeb8cc;--gold:#f0d6a1;--edge:#9e9178;--pane:#0f1526d6;--soft:#ffffff0f;--line:#ffffff1f;--link:#f0d6a1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;background:#0b1020}
+body{color-scheme:dark;margin:0;color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;cursor:url(arrow.png) 3 3,auto}
+a,button,select{cursor:url(hand.png) 9 3,pointer}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.4vw,44px)}h2{font-size:26px;margin:40px 0 14px;color:var(--gold)}h3{font-size:20px;color:var(--gold)}
+p{max-width:68ch;margin:10px 0}a{color:var(--link)}img{max-width:100%}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(14px,3vw)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.glass{background:linear-gradient(180deg,#1b2540c9,var(--pane) 90px);border:1px solid #7f8cab80;border-radius:20px;box-shadow:inset 0 1px 0 #ffffff59,inset 0 0 0 3px #0a0f1d66,inset 0 0 22px #8fb0ff1a,0 18px 50px #0009;-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#bg{position:fixed;inset:0;z-index:-1;background:#1a2440 center/cover;transition:background-image .5s}
+#bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b102033,#0b102099)}
+nav{position:sticky;top:10px;z-index:5;margin:10px auto 0;max-width:1240px;padding-inline:max(14px,3vw)}
+nav .glass{border-radius:16px;padding:6px 8px}
+nav #tabs{display:flex;gap:4px;scrollbar-width:thin;scrollbar-color:#f0d6a166 transparent}
+nav a{display:grid;justify-items:center;gap:1px;color:var(--ink);text-decoration:none;padding:5px 9px 4px;border-radius:11px;white-space:nowrap;font-size:13px;line-height:1.3;border:1px solid transparent}
+nav a:hover{background:#ffffff1a}nav a[aria-current]{background:#f0d6a12e;border-color:var(--gold)}
+#hero .wrap{display:grid;justify-items:center;padding-block:clamp(70px,17vh,170px) 34px;text-align:center}
+#hero h1{font-size:clamp(40px,7vw,76px);text-shadow:0 2px 4px #0a1020,0 4px 30px #0a1020}
+#hero h1+p{font:clamp(19px,2.6vw,27px)/1.3 Marcellus,Georgia,serif;color:#ffe9be;margin:6px 0 24px;text-shadow:0 1px 3px #0a1020,0 2px 16px #0a1020}
+#card{width:min(100%,640px);padding:14px;text-align:left}
+#q{width:100%;height:50px;border:1px solid #8b96b34d;border-radius:12px;padding:0 16px;background:#070b16b3;font-size:17px;box-shadow:inset 0 2px 6px #0008}
+#q::placeholder{color:var(--dim)}
+#hits{display:grid;gap:2px;max-height:46vh;overflow:auto}#hits:not(:empty){margin-top:10px}
+#hits a,#hits>span{display:flex;gap:10px;align-items:center;color:var(--ink);text-decoration:none;padding:6px 8px;border-radius:10px}
+#hits a:hover,#hits a:focus{background:#f0d6a126}#hits small{color:var(--dim);margin-left:auto}
+body.in #hero{display:none}
+</style>
+<div id="bg"></div>
+<nav aria-label="Sections"><div class="glass"><div class="scroll" id="tabs"></div></div></nav>
+<header id="hero"><div class="wrap"><h1>Otherworld Merchant</h1><p>The Wandering Chef · Wiki</p><div id="card" class="glass"><input id="q" type="search" placeholder="Search a creature, dish, item, quest, person…" aria-label="Search the wiki" autocomplete="off"><div id="hits"></div></div></div></header>
+<style>
+main{margin-block:22px 40px!important;min-height:50vh}
+#main{width:calc(100% - 2*max(14px,3vw));max-width:1166px;padding:clamp(16px,3vw,34px)}
+#main>h1{text-align:center}
+#main>h1{margin-bottom:46px;position:relative}#main>h1::before{content:"";position:absolute;left:0;right:0;bottom:-20px;height:1px;max-width:560px;margin:auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}#main>h1::after{content:"";position:absolute;left:50%;bottom:-24px;width:8px;height:8px;margin-left:-4px;background:var(--gold);transform:rotate(45deg);box-shadow:0 0 8px #f0d6a1aa}
+#x{float:right;width:40px;height:40px;display:grid;place-items:center;border-radius:10px;color:var(--ink);text-decoration:none;font-size:24px;line-height:1;margin:-6px -6px 0 8px}#x:hover{background:#ffffff1f}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.slots{grid-template-columns:repeat(auto-fill,minmax(122px,1fr))}
+.t{display:flex;gap:12px;align-items:center;background:linear-gradient(180deg,#ffffff1a,#ffffff0a 40%,#ffffff0d);border:1px solid #8b96b34d;border-radius:14px;padding:9px 12px;text-decoration:none;color:var(--ink);box-shadow:inset 0 1px 0 #ffffff2e}
+.t b{display:block;font-weight:600;line-height:1.25}.t small{color:var(--dim);display:block;line-height:1.35}
+a.t:hover{border-color:var(--gold);background:linear-gradient(180deg,#f0d6a13d,#f0d6a11a)}
+.slots .t{--c:#d9d9d9;flex-direction:column;text-align:center;gap:6px;padding:12px 8px;border-color:color-mix(in srgb,var(--c) 60%,transparent);background:radial-gradient(90% 70% at 50% 105%,color-mix(in srgb,var(--c) 38%,transparent),#0a1020a6);font-size:14px}
+.slots .t:hover{background:radial-gradient(100% 90% at 50% 105%,color-mix(in srgb,var(--c) 62%,transparent),#0a1020a6)}
+.slots .t:has(.uncommon){--c:#73d973}.slots .t:has(.rare){--c:#66a6ff}.slots .t:has(.epic){--c:#bf73ff}.slots .t:has(.legendary){--c:#ffb340}
+.p{flex:none;display:inline-block;background-repeat:no-repeat;vertical-align:middle}
+.top{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-bottom:8px}.top>div{flex:1 1 300px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:18px 0}
+.facts div{background:#070b1699;border:1px solid #8b96b340;padding:11px 14px;border-radius:12px;box-shadow:inset 0 2px 6px #0007}.facts b{display:block;font:22px/1.2 Marcellus,serif;color:var(--gold)}.facts span{color:var(--dim);font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}.bar input,.bar select{height:44px;border:1px solid #8b96b359;border-radius:11px;background:#070b16b3;padding:0 12px;font-size:16px}.bar input{flex:1 1 220px}.bar option{background:#141b2e}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips a,.chips span{display:inline-flex;gap:7px;align-items:center;background:linear-gradient(180deg,#ffffff1f,#ffffff0d);border:1px solid #8b96b340;border-radius:11px;padding:4px 11px 4px 6px;text-decoration:none;color:var(--ink)}.chips a:hover{border-color:var(--gold);background:#f0d6a12e}.chips span.w{padding-left:11px}.chips .p{border:0;padding:0;background-color:transparent}
+table{border-collapse:collapse;width:100%}th{text-align:left;color:var(--gold);font-weight:600;font-size:14px}td,th{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.crumb{color:var(--dim);margin-bottom:14px}
+.note{background:#f0d6a11c;border:1px solid #f0d6a159;border-radius:14px;padding:12px 18px;margin:16px 0}.note p{margin:4px 0}
+.common{color:#d9d9d9}.uncommon{color:#83e083}.rare{color:#8abaff}.epic{color:#d19bff}.legendary{color:#ffc25c}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px 34px}
+#map{position:relative;border-radius:18px;overflow:hidden;background:#8cc4e4;aspect-ratio:1;max-width:900px;margin-inline:auto;border:1px solid var(--edge)}#map img{display:block;width:100%}
+#map a{position:absolute;transform:translate(-50%,-50%);text-decoration:none;background:#0f1526e6;border:1px solid #f0d6a199;color:var(--ink);border-radius:8px;padding:1px 7px;font-size:13px;line-height:1.4;white-space:nowrap}#map a:hover{background:#5a4a2a}#map a.l{background:#a3241bee}
+.tree{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}.tree section{background:#070b1680;border:1px solid #8b96b340;border-radius:16px;padding:16px}.tree .t{background:none;border:0;box-shadow:none;padding:8px 0;align-items:flex-start}
+.news{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:4px 20px}.news>span{color:var(--dim)}.news li{margin:4px 0}.news ul{margin:6px 0 22px;padding-left:20px}@media(max-width:600px){.news{grid-template-columns:minmax(0,1fr)}.slots{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td:not(:first-child)[data-l]:not([data-l=""])::before{content:attr(data-l) ": ";color:var(--dim)}#map a{width:14px;height:14px;padding:0;overflow:hidden;color:transparent;border:2px solid var(--gold);border-radius:50%}}
+footer{padding-block:18px 26px;color:#dfe5f2;text-shadow:0 1px 3px #000;text-align:center}footer p{margin:auto}
+kbd{background:linear-gradient(180deg,#ffffff24,#ffffff0d);border:1px solid #8b96b366;border-radius:7px;padding:2px 8px;font:600 15px Figtree,sans-serif}
+</style>
+<main class="glass" id="main" style="margin-inline:auto"><p>Opening the book…</p></main>
+<footer><div class="wrap"><p id="foot">Otherworld Merchant: The Wandering Chef</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D,I={},C={},P={},Q={},SK={};
+const cap=s=>s?s[0].toUpperCase()+s.slice(1):'',slug=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const coin=n=>{n=Math.round(n);const g=n/1e4|0,s=(n%1e4)/100|0,b=n%100;return [g&&g+' gold',s&&s+' silver',(b||!n)&&b+' bronze'].filter(Boolean).join(' ')};
+const SHEET={menu:[72,11],items:[96,20],foes:[128,10],skills:[96,10],talents:[72,10],heroes:[240,6,420]};
+const pic=(k,id,w=44)=>{const n=D.pic[k][id];if(n==null)return '';const [c,cols,tall]=SHEET[k],h=w*(tall||c)/c,rows=Math.ceil((Math.max(...Object.values(D.pic[k]))+1)/cols);return `<span class="p" style="width:${w}px;height:${h}px;background-image:url(${k}.webp);background-size:${w*cols}px ${h*rows}px;background-position:-${n%cols*w}px -${(n/cols|0)*h}px${k=='foes'?';border-radius:50%;background-color:#dfe8f833;box-shadow:0 0 0 1px #f0d6a1aa':''}"></span>`};
+const LAND=h=>D.rules.habitats[h]||cap(h);
+const chip=(id,n)=>I[id]?`<a href="#i-${slug(id)}">${pic('items',id,30)}${n>1?n+' × ':''}${E(I[id].name)}</a>`:'';
+const chips=o=>`<div class="chips">${(Array.isArray(o)?o.map(x=>[x,1]):Object.entries(o||{})).map(([k,n])=>chip(k,n)).join('')}</div>`;
+const foe=id=>C[id]?`<a href="#c-${slug(id)}">${pic('foes',id,34)}${E(C[id].name)}</a>`:'';
+const foes=l=>`<div class="chips">${[...new Set(l)].map(foe).join('')}</div>`;
+const tile=(h,p,t,s,c='')=>`<a class="t" href="#${h}">${p}<span><b class="${c}">${E(t)}</b><small>${E(s)}</small></span></a>`;
+const facts=l=>`<div class="facts">${l.filter(x=>x&&x[1]!=null&&x[1]!=='').map(([a,b])=>`<div><b>${E(b)}</b><span>${E(a)}</span></div>`).join('')}</div>`;
+const paras=t=>E(t).split('\n\n').map(p=>`<p>${p.replace(/\n/g,'<br>')}</p>`).join('');
+const crumb=(h,t)=>`<div class="crumb"><a href="#${h}">${t}</a></div>`;
+const table=(h,r)=>`<table class="stack"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${r.map(x=>`<tr>${x.map((c,j)=>`<td data-l="${h[j]}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+const CAT={dish:'Dishes',ingredient:'Ingredients',modern_food:'From the old world',seasoning:'Seasonings',equipment:'Tools and kits',material:'Materials',potion:'Potions',gear:'Special equipment'};
+const SLOT={weapon:'Weapon',head:'Head',armor:'Chest',hands:'Hands',legs:'Legs',feet:'Feet',back:'Cloak',neck:'Amulet',ring:'Ring',relic:'Relic'};
+const TEMP={peaceful:'Peaceful',curious:'Curious',demanding:'Proud',aggressive:'Aggressive'};
+const bonus=b=>Object.entries(b||{}).map(([k,v])=>`+${Math.abs(v)<1?Math.round(v*1000)/10+'%':v} ${(D.bonus_names[k]||k).toLowerCase()}`).join(', ');
+const itemTile=i=>tile('i-'+slug(i.id),pic('items',i.id,64),i.name,i.equip?`${SLOT[i.equip]}, level ${i.need||1}`:i.price?coin(i.price):CAT[i.category]||'',i.rarity);
+
+const goal=o=>{const n=o.qty||1,c=o.species&&C[o.species]?C[o.species].name:'',p=o.npc&&P[o.npc]?P[o.npc].name:'',i=o.item&&I[o.item]?I[o.item].name:'';
+return ({talk:`Speak with ${p}`,deliver:`Bring ${n} × ${i} to ${p}`,hunt:`Defeat ${n} × ${c}`,feed:`Feed ${n} × ${c}`,visit:`Travel to ${o.place}`,dungeon:`Clear ${o.place||'a dungeon'}`,search:`${o.goal||'Search'} (${n} places near ${o.town||'the town'})`,camp:`Break the camp of ${o.name||c} near ${o.town||'the town'}`,rush:`Carry ${o.what||'the parcel'} to ${p} in time`,escort:`Walk with the caravan from ${o.from} to ${o.to}`,fish:`Catch ${n} fish`,orders:`Fill ${n} food orders`,befriend:`Make friends with ${n} creature${n>1?'s':''}`,befriend_species:`Make friends with a ${c}`,guild:'Register at the Adventurers’ Guild',contract:`Finish ${n} guild contract${n>1?'s':''}`,stall:`Sell ${n} things at your stall`,home:'Raise your own cottage',boss:`Defeat ${n} world boss${n>1?'es':''}`,defeat:`Defeat ${n} monsters`,warlord:'Defeat a warlord',perfect:`Cook ${n} perfect dishes`,raid:'Hold a village in a raid'})[o.type]||cap(o.type)};
+
+const pages={
+start(){return `<h2 style="margin-top:0">Where do you want to go?</h2><div class="grid">${[['guide','campfire_kit','Guide','How everything works'],['creatures','','Creatures',D.creatures.length+' animals and monsters'],['recipes','curry_rice','Recipes',D.recipes.length+' dishes to cook'],['classes','','Classes','Skills and talents'],['items','honey','Items','Food, materials, tools'],['equipment','plate_armor_2','Equipment','Weapons and armour'],['map','homestead_deed','World map','Towns, dungeons, lairs'],['quests','bread_loaf','Quests',D.quests.length+' quests'],['dungeons','core_4','Dungeons and tower','Ten labyrinths, endless floors'],['events','festival_token','Events','Festivals, world bosses, ordeals'],['people','lotus_tea','People',D.people.length+' townsfolk'],['achievements','trophy','Titles',D.achievements.length+' achievements']].map(([h,i,t,s])=>tile(h,h=='creatures'?pic('foes','griffin',56):h=='classes'?pic('skills','cleave',52):pic('items',i,52),t,s)).join('')}</div>
+<h2>What is new</h2>${news(2)}<p><a href="#news">All changes</a></p>
+<h2>First steps</h2><div class="cols">${['Getting started','Cooking','Creatures & companions'].map(n=>{const g=D.guide.find(x=>x[0]==n);return `<div><h3>${E(n)}</h3>${paras(g[1].split('\n\n')[0])}<a href="#g-${slug(n)}">Read on</a></div>`}).join('')}</div>`},
+news(){return `<h1>What is new</h1>${news()}`},
+guide(){return `<h1>Guide</h1><p>The same pages as in the game (F1).</p><div class="grid">${D.guide.map(g=>tile('g-'+slug(g[0]),'',g[0],g[1].slice(0,86).replace(/\s\S*$/,'')+'…')).join('')}</div><h2 id="keys">Keys</h2>${table(['Key','What it does'],D.controls.map(c=>[`<kbd>${E(c[0])}</kbd>`,E(c[1])]))}`},
+creatures(){return `<h1>Creatures</h1><p>What it likes to eat decides whether it becomes your friend.</p>${bar('creatures',[['land','All lands',Object.entries(D.rules.habitats)],['mood','Every mood',Object.entries(TEMP)],['use','All',[['tame','Can be a companion'],['ride','Can be ridden'],['boss','Bosses']]]])}<div class="grid" id="list"></div>`},
+recipes(){return `<h1>Recipes</h1><p>Answer the calls while it cooks. All of them in time make a perfect dish: one more on the plate.</p>${bar('recipes',[['how','Every way',[...new Set(D.recipes.map(r=>r.method))].map(m=>[m,cap(m)])]])}<div class="grid" id="list"></div>`},
+items(){return `<h1>Items</h1>${bar('items',[['cat','Everything',Object.entries(CAT)]])}<div class="grid slots" id="list"></div>`},
+equipment(){return `<h1>Equipment</h1><p>Found pieces come in five rarities. Three pieces of one kind give 3% more health and damage, all five 8%.</p>${bar('equipment',[['slot','Every place',Object.entries(SLOT)],['who','Every class',D.classes.map(c=>[c.id,c.name])]])}<div class="grid slots" id="list"></div>`},
+classes(){return `<h1>Classes</h1><div class="tree" style="margin-top:20px">${D.classes.map(c=>`<section><a class="t" href="#k-${c.id}">${pic('heroes',(D.heroes.find(h=>h.class==c.id&&D.pic.heroes[h.id]!=null)||{}).id,92)}<span><b style="font-size:21px">${E(c.name)}</b><small>${E(c.role)}</small>${E(c.text)}</span></a></section>`).join('')}</div>
+<h2>Trials of the goddess</h2>${table(['Level','Trial','Reward'],D.trials.map(t=>[t.level,E(t.name),t.points?t.points+' skill points':`Skills ${Math.round((t.mastery||0)*100)}% stronger`]))}
+<h2>Blows struck together</h2><p>Two heroes of different classes hit the same enemy with a skill within three seconds.</p>${table(['Classes','Blow','Besides the damage'],D.combos.map(c=>[cap(c.a)+' and '+cap(c.b),`<b>${E(c.name)}</b>`,cap(E(c.words))]))}
+<h2>Heroes</h2><div class="grid">${D.heroes.map(h=>`<div class="t">${pic('heroes',h.id,84)}<span><b>${E(h.name)}</b><small>${E(h.title)}, ${E(h.class)}</small>${E(h.text)}</span></div>`).join('')}</div><h2>More clothes</h2><div class="chips">${D.outfits.map(o=>`<span class="w">${E(o.name)} · ${cap(o.class)}</span>`).join('')}</div><h2>Dances and gestures</h2><div class="chips">${Object.values(D.rules.dances).map(d=>`<span class="w">${E(d[0])}</span>`).join('')}</div>`},
+map(){const at=(x,z)=>`left:${(x/1e4+.5)*100}%;top:${(z/1e4+.5)*100}%`,T=Object.fromEntries(D.towns.map(t=>[t.name,t.at]));return `<h1>World map</h1><p>Ten by ten kilometres. Waystones take you to every town you have visited.</p><div id="map"><img src="map.webp" alt="Painted map of the continent">${D.towns.map(t=>`<a href="#t-${slug(t.name)}" style="${at(t.at[0],t.at[2])}">${E(t.name)}</a>`).join('')}${D.lairs.map(l=>`<a class="l" href="#c-${slug(l.species)}" style="${at(l.x,l.z)}" title="${E(C[l.species].name)}">☠</a>`).join('')}</div>
+<h2>Towns</h2><div class="grid">${D.towns.map(t=>tile('t-'+slug(t.name),'',t.name,[D.town_levels[t.name]?'From level '+D.town_levels[t.name]:'',D.guild_towns.includes(t.name)?'guild hall':'',t.isle?'island':'',t.capital?'royal capital':''].filter(Boolean).join(' · '))).join('')}</div>
+<h2>Ferries</h2>${table(['From','To'],Object.entries(D.estate.FERRY).map(([a,b])=>[E(a),b.map(E).join(', ')]))}
+<h2>Fish</h2>${table(['Fish','Where and when'],D.fish.map(f=>[`<div class="chips">${chip(f.item)}</div>`,E((I[f.item].from||[])[0]||'')]))}
+<h2>Building your house</h2><p>Land is for sale from level ${D.estate.MIN_LEVEL}. A small cottage needs this much; bigger houses need more. Selling gives back ${D.estate.SELL_SHARE*100|0}%.</p>${table(['Step','Materials'],D.estate.STAGES.map((s,i)=>[['Foundation','Timber frame','Walls and roof'][i],chips(s)]))}`},
+quests(){return `<h1>Quests</h1>${bar('quests',[['kind','All quests',[['story','Main story'],['side','Side quests']]],['town','Every town',D.towns.map(t=>[t.name,t.name])]])}<div class="grid" id="list"></div>`},
+people(){return `<h1>People</h1>${bar('people',[['town','Every town',D.towns.map(t=>[t.name,t.name])],['job','Everybody',[['trade','Buys and sells'],['guild','Works for the guild'],['smith','Smith'],['ferry','Ferryman'],['quest','Has quests']]]])}<div class="grid" id="list"></div>`},
+dungeons(){const R=D.rules;return `<h1>Dungeons and the Endless Tower</h1>
+<h2>Four difficulties</h2>${table(['','Monsters','Guardian','Coins','Experience',''],R.difficulty.map(d=>[`<b>${d.name}</b>`,`${d.low>0?'+':''}${d.low} to ${d.high>0?'+':''}${d.high} levels`,`${d.boss>0?'+':''}${d.boss} levels`,Math.round(d.coins*100)+'%',Math.round(d.xp*100)+'%',E(d.text)]))}
+<h2>The ten dungeons</h2>${D.dungeons.map(d=>`<div style="margin-bottom:26px"><h3>${E(d.name)}</h3><p>Near ${E(d.town)}, made for level ${d.level}. On the floor: ${E(d.pool_name)}.</p>${foes([d.boss,...d.strong,...d.weak])}<p>Treasure</p>${chips(d.loot.map(l=>l[0]))}</div>`).join('')}
+<h2>Twists</h2>${table(['Twist','What it does'],Object.values(R.twists).map(t=>[`<b>${E(t.name)}</b>`,E(t.text)]))}
+<h2>The Endless Tower</h2>${table(['Floor','Level of the monsters','Coins'],D.tower.map(t=>[t.floor,t.level,coin(t.coins)]))}<h3 style="margin-top:22px">What may wait on a floor</h3>${table(['Floor','Words at the door'],Object.values(R.tower_kinds).map(t=>[`<b>${E(t[0])}</b>`,E(t[1])]))}<h3 style="margin-top:22px">Titles</h3><div class="chips">${Object.entries(R.tower_titles).map(([f,t])=>`<span class="w">Floor ${f}: ${E(t)}</span>`).join('')}</div>`},
+events(){const R=D.rules,V=R.vows,M=['January','February','March','April','May','June','July','August','September','October','November','December'];return `<h1>Events</h1>
+<h2>Festivals of the year</h2>${table(['Month','Festival','Words'],R.year.map((f,i)=>[M[i],`<b>${E(f[0])}</b>`,E(f[4])]))}<h3 style="margin-top:22px">The festival stall</h3>${table(['Goods','Price'],R.stall.map(s=>[s[0]=='TITLE'?'The title of the month':`<div class="chips">${chip(s[0],s[1])}</div>`,s[2]+' lucky charms']))}
+<h2>World bosses</h2><p>They come at ${R.hours.map(h=>h+':00').join(', ')}, by the clock of the host, near one of these towns: ${R.beast_towns.map(E).join(', ')}.</p><div class="grid">${R.beasts.map(b=>tile('c-'+slug(b.species),pic('foes',b.species,64),b.name,b.text)).join('')}</div>
+<h2>Ordeals of the goddess</h2>${table(['You do without','What it means','Weight'],Object.values(V.RULES).map(r=>[`<b>${E(r[0])}</b>`,E(r[1]),r[2]]))}<br>${table(['Task','Goal'],Object.values(V.TASKS).map(t=>[`<b>${E(t[0])}</b>`,E(t[1].replace('%d',t[2]))]))}
+<h2>Rival parties</h2>${table(['Party','What they say'],R.rivals.map(r=>[`<b>${E(r.name)}</b>`,E(r.hello)]))}
+<h2>Registered parties</h2><p>Points to the next examination, from F to S: ${R.band_need.join(', ')}.</p>${table(['Examiner','Words'],R.exams.map(x=>[`<b>${E(x[0])}</b>`,E(x[3])]))}
+<h2>The red moon</h2><p>About ${Math.round(R.moon.CHANCE*100)} nights in a hundred turn red, with at least ${R.moon.REST} quiet nights between them. These walk only then:</p>${foes(R.moon.FOLK)}
+<h2>Tales without end</h2><p>From level 5 on four of them always wait somewhere, made for your level.</p><div class="chips">${Object.values(D.tale_kinds).flat().filter(t=>!t.includes('%')).map(t=>`<span class="w">${E(t)}</span>`).join('')}</div>`},
+achievements(){return `<h1>Titles and achievements</h1><p>Wear a title and it makes you stronger. ${D.achievements.length} deeds are waiting in the Codex.</p>${bar('achievements',[])}<div id="list"></div>`},
+numbers(){const R=D.rules,B=R.bestiary;return `<h1>Numbers</h1><h2>Levels</h2>${table(['Level','Experience to the next','Health of a monster','Bite of a monster','Experience for one'],D.levels.map(l=>[l.level,l.need.toLocaleString('en'),'× '+Math.round(l.foe_health*10)/10,'× '+Math.round(l.foe_damage*100)/100,Math.round(l.kill_xp).toLocaleString('en')]))}
+<h2>Awakening of companions</h2>${table(['Becomes','Level','Victories','Favourite dishes','Crystals'],R.awaken.map((a,i)=>[`<b>${R.ranks[i+1]}</b>`,a.level,a.wins,a.treats,`<div class="chips">${chip('core_'+a.core,a.cores)}</div>`]))}
+<h2>Companions of one element</h2>${table(['Element','Two','Three or four','Five'],Object.entries(D.resonance).map(([k,w])=>[`<b>${R.elements[k]}</b>`,...w.map(E)]))}
+<h2>Powers of a weapon</h2><p>They wake at levels ${R.arms.GIFT_LEVELS.join(', ')} of the weapon. Choose one of eight each time.</p>${table(['Power','What it does'],Object.values(R.arms.GIFTS).map(g=>[`<b>${E(g[0])}</b>`,E(g[1])]))}
+<h2>Bestiary</h2>${table(['Page','Defeated','Bosses','More damage','Less damage taken'],B[4].map((n,i)=>[`<b>${n}</b>`,i?B[0][i-1]:0,i?B[1][i-1]:0,Math.round(B[2][i]*100)+'%',Math.round(B[3][i]*100)+'%']))}<h2>Good meals</h2><div class="chips">${Object.values(D.buffs).map(b=>`<span class="w">${E(b)}</span>`).join('')}</div>`},
+chat(){return `<h1>Commands</h1><p>Type them into the chat, or open the list with /commands.</p>${D.rules.commands.map(([n,w,l])=>`<h2>${E(n)}</h2>${w==1?'<p>For whoever hosts, everybody in singleplayer, and admins.</p>':w==2?'<p>Only with a hero whose name begins with Test.</p>':''}${table(['Command','What it does'],l.map(c=>[`<kbd>/${E(c[0])}${c[1]?' '+E(c[1]):''}</kbd>`,E(c[2])]))}`).join('')}`}
+};
+const news=n=>`<div class="news">${D.news.slice(0,n).map(x=>`<span>${E(x.date)}</span><div><h3>${E(x.title)}</h3><ul>${x.points.map(p=>`<li>${E(p)}</li>`).join('')}</ul></div>`).join('')}</div>`;
+const bar=(id,sel)=>`<div class="bar"><input id="f-${id}" type="search" placeholder="Filter by name" aria-label="Filter by name">${sel.map(([k,all,o])=>`<select id="s-${k}" aria-label="${all}"><option value="">${all}</option>${o.map(([v,t])=>`<option value="${E(v)}">${E(t)}</option>`).join('')}</select>`).join('')}</div>`;
+
+const one={
+c(c){const lands=[c.habitat,...(c.also||[])],best=D.creatures;return crumb('creatures','Creatures')+`<div class="top">${pic('foes',c.id,160)}<div><h1>${E(c.name)}</h1><p>${c.boss?'Boss':TEMP[c.temperament]}${c.element?', '+D.rules.elements[c.element]:''}. Lives here: ${lands.map(LAND).join(', ')}.</p>${c.recruitable?`<p>${c.temperament=='aggressive'?`Can become a companion: feed it at your fire${c.friend_chance?` (${Math.round(c.friend_chance*100)}% for one meal, more with a favourite dish)`:''}.`:'Becomes a companion when you feed it often enough.'}</p>`:'<p>Never becomes a companion.</p>'}</div></div>
+${facts([['levels',(c.levels||[]).join(' to ')],['health at its first level',c.hp],['bite at its first level',c.damage||'none'],['speed, metres a second',c.speed],['height in metres',c.model_height],['walks in packs of',c.pack]])}
+${c.favorite_foods?`<h2>Favourite dishes</h2>${chips(c.favorite_foods)}`:''}${c.disliked_foods?`<h2>Does not like</h2>${chips(c.disliked_foods)}`:''}${c.drops?`<h2>Leaves behind</h2>${chips(c.drops)}`:''}
+${c.ability||c.ride?`<h2>As a companion</h2>${c.ability&&D.pet_abilities[c.ability]?`<p>${E(D.pet_abilities[c.ability])}</p>`:''}${c.ride?`<p>You can ride it: click on it. It runs ${Math.round(c.ride[1]*100)}% as fast as you.</p>`:''}${D.rules.bites[c.element]?`<p>${E(D.rules.bites[c.element])}.</p>`:''}`:''}
+${(l=>l.length?`<h2>Quests about it</h2><div class="grid">${l.map(qTile).join('')}</div>`:'')(D.quests.filter(q=>q.objectives.some(o=>o.species==c.id||o.chief==c.id)))}`},
+i(i){const r=D.recipes.filter(r=>r.result==i.id),u=D.recipes.filter(r=>r.ingredients[i.id]||(r.tools||[]).includes(i.id)),g=D.items.filter(x=>x.forge&&x.forge.materials[i.id]),lov=D.creatures.filter(c=>(c.favorite_foods||[]).includes(i.id)),drop=D.creatures.filter(c=>c.drops&&c.drops[i.id]);return crumb(i.equip?'equipment':'items',i.equip?'Equipment':'Items')+`<div class="top">${pic('items',i.id,120)}<div><h1>${E(i.name)}</h1><p><b class="${i.rarity}">${cap(i.rarity)}</b> · ${i.equip?SLOT[i.equip]:CAT[i.category]||''}${i.need>1?', from level '+i.need:''}${i.classes?', for '+i.classes.map(cap).join(', '):''}</p><p>${E(i.description)}</p></div></div>
+${facts([['worth',coin(i.value||0)],i.price&&['at the Marketplace',coin(i.price)],i.shop_level>1&&['sold from level',i.shop_level],i.food_quality&&['quality as food',i.food_quality],i.mana&&['mana',typeof i.mana=='number'?(i.mana<=1?Math.round(i.mana*100)+'%':i.mana):''],...(i.gives||[]).map(x=>[x[0].toLowerCase(),x[1]])])}
+${i.curse?`<div class="note"><p>☠ ${E(i.curse)}</p></div>`:''}${i.meal?`<div class="note"><p>As a meal at level 50: ${E(i.meal)}</p></div>`:''}
+${(i.from||[]).length?`<h2>Where to get it</h2><ul>${i.from.map(f=>`<li>${E(f)}</li>`).join('')}</ul>`:''}${drop.length?foes(drop.map(c=>c.id)):''}
+${r.length?`<h2>Recipe</h2>${r.map(rec).join('')}`:''}${i.forge?`<h2>Forged by a smith</h2>${chips(i.forge.materials)}<p>And ${coin(i.forge.copper)}.</p>`:''}
+${lov.length?`<h2>Who loves it</h2>${foes(lov.map(c=>c.id))}`:''}${u.length?`<h2>Cook with it</h2>${chips(u.map(x=>x.result))}`:''}${g.length?`<h2>Forge from it</h2>${chips(g.map(x=>x.id))}`:''}`},
+k(c){return crumb('classes','Classes')+`<div class="top">${pic('heroes',(D.heroes.find(h=>h.class==c.id&&D.pic.heroes[h.id]!=null)||{}).id,150)}<div><h1>${E(c.name)}</h1><p>${E(c.text)}</p><div class="chips">${c.good.map(g=>`<span class="w">${E(g)}</span>`).join('')}<span class="w">${E(c.hard)}</span></div></div></div>${facts([['health at level 1',c.hp],['main ability',({str:'Strength',int:'Intelligence',dex:'Dexterity',vit:'Vitality'})[c.main]],['role',c.role],['blessing for the party',c.team.name]])}<p>${E(c.team.text)} ${E(c.team.words)}</p>
+<h2>Skills</h2><div class="tree">${c.branches.map((b,n)=>`<section><h3>${E(b)}</h3>${c.skills.filter(s=>(s.branch||0)==n).map(s=>`<div class="t">${pic('skills',s.id,48)}<span><b>${E(s.name)}</b><small>Level ${s.level} · ${s.mana} mana · ${s.cd} s</small>${E(s.text)}</span></div>`).join('')}</section>`).join('')}</div>
+<h2>Talents</h2><div class="tree">${c.talent_branches.map((b,n)=>`<section><h3>${E(b)}</h3>${c.talents.filter(s=>(s.branch||0)==n).map(s=>`<div class="t">${pic('talents',s.icon,38)}<span><b>${E(s.name)}</b><small>Level ${s.level} · ${s.ranks} rank${s.ranks>1?'s':''}</small>${E(s.text)}</span></div>`).join('')}</section>`).join('')}</div>`},
+q(q){const g=P[q.giver],r=q.reward||{};return crumb('quests','Quests')+`<h1>${E(q.title)}</h1><p>${q.story?'♛ Main story. ':''}From level ${q.level}${g?`, given by <a href="#n-${slug(g.id)}">${E(g.name)}</a> in ${E(g.town)}`:''}.</p><p>${E(q.text)}</p><h2>What to do</h2><ul>${q.objectives.map(o=>`<li>${E(goal(o))}</li>`).join('')}</ul>${foes(q.objectives.map(o=>o.species).filter(Boolean))}${chips(q.objectives.map(o=>o.item).filter(Boolean))}
+<h2>Reward</h2><p>${r.copper?coin(r.copper):''}${r.gear?` and equipment: ${r.gear.map(s=>(SLOT[s]||s).toLowerCase()).join(', ')}`:''}</p>${chips(r.items)}${q.choice.length?`<h2>You decide</h2><ul>${q.choice.map(c=>`<li>${E(c)}</li>`).join('')}</ul>`:''}
+${(l=>l.length?`<h2>Comes after</h2><div class="grid">${l.map(qTile).join('')}</div>`:'')((q.after||[]).map(a=>Q[a]).filter(Boolean))}${(l=>l.length?`<h2>Opens the way to</h2><div class="grid">${l.slice(0,24).map(qTile).join('')}</div>`:'')(D.quests.filter(x=>(x.after||[]).includes(q.id)))}`},
+n(n){const t=D.rules.trades[n.trader],q=D.quests.filter(q=>q.giver==n.id),what=l=>`<div class="chips">${l.map(x=>x[0]=='#'?`<span class="w">${CAT[x.slice(1)]||cap(x.slice(1))}</span>`:chip(x)).join('')}</div>`;return crumb('people','People')+`<h1>${E(n.name)}</h1><p>${E(n.title)} in <a href="#t-${slug(n.town)}">${E(n.town)}</a>.</p><div class="note"><p>“${E(n.line)}”</p></div>${t?`<h2>Buys</h2>${what(t.buys||[])}<h2>Sells</h2>${what(t.sells||[])}`:''}${q.length?`<h2>Quests</h2><div class="grid">${q.map(qTile).join('')}</div>`:''}`},
+t(t){const n=D.people.filter(p=>p.town==t.name),d=D.dungeons.filter(d=>d.town==t.name),q=D.quests.filter(q=>P[q.giver]?.town==t.name);return crumb('map','World map')+`<h1>${E(t.name)}</h1>${facts([['level of the land',D.town_levels[t.name]],['place on the map',Math.round(t.at[0])+', '+Math.round(t.at[2])],['houses',t.houses],['guild hall',D.guild_towns.includes(t.name)?'Yes':'No']])}${d.map(d=>`<div class="note"><p><b>${E(d.name)}</b>, a dungeon for level ${d.level}, lies nearby.</p></div>`).join('')}${D.estate.FERRY[t.name]?`<p>Ferries to ${D.estate.FERRY[t.name].map(E).join(', ')}.</p>`:''}<h2>People</h2><div class="grid">${n.map(nTile).join('')}</div>${q.length?`<h2>Quests</h2><div class="grid">${q.map(qTile).join('')}</div>`:''}`},
+g(g){return crumb('guide','Guide')+`<h1>${E(g[0])}</h1>${paras(g[1])}`}
+};
+const rec=r=>`<div class="note"><p><b>${cap(r.method)}</b> on ${r.stations.map(s=>s=='campfire'?'a campfire':'a stove').join(' or ')}, ${r.time} seconds, makes ${r.result_qty}. Its smell reaches ${r.scent_radius} metres.</p></div>${chips(r.ingredients)}${(r.tools||[]).length?`<p>You need</p>${chips(r.tools)}`:''}`;
+const qTile=q=>tile('q-'+slug(q.id),'',(q.story?'♛ ':'')+q.title,`Level ${q.level} · ${P[q.giver]?P[q.giver].name+', '+P[q.giver].town:''}`);
+const nTile=n=>tile('n-'+slug(n.id),'',n.name,n.title+' · '+n.town);
+const has=(t,q)=>t.toLowerCase().includes(q),val=k=>$('s-'+k)?.value||'';
+const lists={
+creatures:q=>D.creatures.filter(c=>has(c.name,q)&&(!val('land')||[c.habitat,...(c.also||[])].includes(val('land')))&&(!val('mood')||c.temperament==val('mood'))&&(!val('use')||(val('use')=='tame'?c.recruitable:c[val('use')]))).map(c=>tile('c-'+slug(c.id),pic('foes',c.id,68),c.name,LAND(c.habitat)+(c.levels?', level '+c.levels.join('–'):'')+(c.boss?', boss':''))),
+recipes:q=>D.recipes.filter(r=>(has(r.name,q)||Object.keys(r.ingredients).some(k=>has(I[k].name,q)))&&(!val('how')||r.method==val('how'))).map(r=>tile('i-'+slug(r.result),pic('items',r.result,60),r.name,Object.entries(r.ingredients).map(([k,n])=>n+' '+I[k].name).join(', '))),
+items:q=>D.items.filter(i=>!i.equip&&has(i.name,q)&&(!val('cat')||i.category==val('cat'))).map(itemTile),
+equipment:q=>D.items.filter(i=>i.equip&&has(i.name,q)&&(!val('slot')||i.equip==val('slot'))&&(!val('who')||!i.classes||i.classes.includes(val('who')))).sort((a,b)=>(a.need||1)-(b.need||1)).map(itemTile),
+quests:q=>D.quests.filter(x=>has(x.title,q)&&(!val('kind')||!!x.story==(val('kind')=='story'))&&(!val('town')||P[x.giver]?.town==val('town'))).sort((a,b)=>a.level-b.level).map(qTile),
+people:q=>D.people.filter(n=>has(n.name+' '+n.title,q)&&(!val('town')||n.town==val('town'))&&(!val('job')||(val('job')=='trade'?n.trader:val('job')=='quest'?D.quests.some(x=>x.giver==n.id):n[val('job')]))).map(nTile),
+achievements:q=>[table(['Achievement','How','Title','Gives'],D.achievements.filter(a=>has(a.name+' '+(a.title||'')+' '+a.description,q)).map(a=>[`<b>${E(a.name)}</b>`,E(a.description),E(a.title||''),E(bonus(a.bonus))]))]
+};
+const TABS=[['home','Home','hearty','aurelia'],['guide','Guide','help','campfire'],['creatures','Creatures','companions','forest'],['recipes','Recipes','aroma','coast'],['items','Items','bag','campfire'],['equipment','Equipment','dex','throne'],['classes','Classes','str','throne'],['map','Map','map','coast'],['quests','Quests','quests','swamp'],['dungeons','Dungeons','skills','dragon'],['events','Events','charm','blossom'],['people','People','character','aurelia'],['achievements','Titles','codex','snow'],['numbers','Numbers','int','night'],['chat','Commands','menu','night'],['news','News','talk','blossom']];
+let index=[];
+const show=()=>{const h=location.hash.slice(1)||'home',m=h.match(/^([cikqntg])-(.+)$/),main=$('main');let html,tab=h,title='';
+if(m){const F={c:D.creatures,i:D.items,k:D.classes,q:D.quests,n:D.people,t:D.towns,g:D.guide}[m[1]],x=F.find(v=>slug(m[1]=='t'?v.name:m[1]=='g'?v[0]:v.id)==m[2]);if(x){html=one[m[1]](x);tab={c:'creatures',i:x.equip?'equipment':'items',k:'classes',q:'quests',n:'people',t:'map',g:'guide'}[m[1]];title=x.name||x.title||x[0]}}
+if(!html){if(h=='home'||!pages[h]||h=='start'){tab='home';html=pages.start()}else html=pages[h]()}
+document.body.classList.toggle('in',tab!='home');main.innerHTML=(tab=='home'?'':'<a id="x" href="#home" aria-label="Close, back to the start">×</a>')+html;$('bg').style.backgroundImage=`url(${TABS.find(t=>t[0]==tab)[3]}.webp)`;$('hits').innerHTML='';
+$('tabs').innerHTML=TABS.map(([k,t,i])=>`<a href="#${k}"${k==tab?' aria-current="page"':''}>${pic('menu',i,28)}${t}</a>`).join('');
+const cur=$('tabs').querySelector('[aria-current]');if(cur)$('tabs').scrollLeft=Math.max(0,cur.offsetLeft-$('tabs').offsetLeft-60);
+const l=lists[h],box=$('list');if(l&&box){const go=()=>{const r=l(($('f-'+h).value||'').trim().toLowerCase());box.innerHTML=r.join('')||'<p>Nothing by that name. Try fewer letters.</p>'};main.querySelectorAll('.bar input,.bar select').forEach(e=>e.addEventListener('input',go));go()}
+scrollTo(0,0)};
+const find=()=>{const q=$('q').value.trim().toLowerCase();if(!D||q.length<2){$('hits').innerHTML='';return}
+const r=index.filter(x=>x[0].includes(q)).sort((a,b)=>(a[0].startsWith(q)?0:1)-(b[0].startsWith(q)?0:1)).slice(0,12);
+$('hits').innerHTML=r.map(x=>`<a href="#${x[1]}">${x[3]}${E(x[2])}<small>${x[4]}</small></a>`).join('')||'<span>Nothing found. Try another word.</span>'};
+$('q').addEventListener('input',find);$('q').addEventListener('keydown',e=>{if(e.key=='Enter'){const a=$('hits').querySelector('a');if(a)location.hash=a.getAttribute('href')}});
+fetch('wiki.json').then(r=>r.json()).then(d=>{D=d;for(const x of D.items)I[x.id]=x;for(const x of D.creatures)C[x.id]=x;for(const x of D.people)P[x.id]=x;for(const x of D.quests)Q[x.id]=x;
+const add=(l,k,n,p,w)=>l.forEach(x=>index.push([n(x).toLowerCase(),k+'-'+slug(k=='t'?x.name:k=='g'?x[0]:x.id),n(x),p(x),w]));
+add(D.creatures,'c',x=>x.name,x=>pic('foes',x.id,32),'Creature');add(D.items,'i',x=>x.name,x=>pic('items',x.id,32),'Item');add(D.classes,'k',x=>x.name,()=>'','Class');add(D.quests,'q',x=>x.title,()=>'','Quest');add(D.people,'n',x=>x.name,()=>'','Person');add(D.towns,'t',x=>x.name,()=>'','Town');add(D.guide,'g',x=>x[0],()=>'','Guide');
+$('foot').textContent=`Otherworld Merchant: The Wandering Chef. Made from the game itself on ${D.made}, version ${D.version}.`;
+addEventListener('hashchange',show);show()}).catch(()=>{$('main').innerHTML='<p>The book could not be opened. Load the page again.</p>'});
+}
+</script>
+</body>
+</html>
