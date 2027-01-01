@@ -1,7 +1,8 @@
 {
 "made":"2027-01-01",
-"version":"292",
+"version":"295",
 "news":[
+{"date":"2027-01-01","title":"Fairer blows, drawn skills","points":["The magic itself is drawn now: balls of light, pillars, shields, ice, stones, waves and spirit animals have clear tones, ink edges and white flashes.","Better armour and more Vitality always help now: defence no longer stops at 65%, each further bit only adds a little less.","In a dungeon a much weaker friend is hit harder than a strong one, as it should be, but one blow never takes more than a quarter of his health, or half of it from a guardian.","Monsters from level 20 on bite a little harder, so that good equipment is worth having.","Every skill begins with a glint and lands in a crown of brush strokes in its colour. Dashes and the greatest skills draw lines at the rim of the picture (Calm interface turns them off).","One blow or spell flows into the next without a jerk."]},
 {"date":"2027-01-01","title":"Painted ground, gates on the roads","points":["The grounds are painted with a broad brush now: calmer, softer and closer to the look of the houses and heroes.","Town gates stand over the roads that really lead out of a town, and no fence crosses the way any more.","Companions stay where they are when you turn the camera.","The campfire of the first morning burns, and nobody sits with his feet in it.","Spells and heavy blows leave their mark: burns, frost, broken earth and beds of blossoms, hollows in snow and sand, rings on water, and grass that is blown flat for a moment.","Blades, shields and everything of iron shine like drawn metal."]},
 {"date":"2026-12-31","title":"New ground under your feet","points":["Twelve grounds painted anew: turf, forest floor, paths, gravel, desert and beach sand, snow, rock, ash, mud, dry grass and paving.","Sand, snow and mud keep the prints of boots, paws, hooves and claws. A hard landing leaves a hollow, and the marks fade after a while.","Wind draws ribbons of loose sand and snow over the ground.","Big boulders wear the same rock as the cliffs, with moss, sand or snow lying on top.","Settings → Screen → Calm interface: windows open at once and the light on the glass stands still."]},
 {"date":"2026-12-31","title":"The wiki in the game, and a quicker start","points":["The wiki has its own site and a button in the game: beside your purse, in the menu, or F6.","The world opens in a little more than half the time.","Towns ask less of the processor: people behind your back, the tutorial and the windows no longer work for nothing."]},
@@ -1072,16 +1073,16 @@
 {"foe_damage":1.0,"foe_health":1.0,"kill_xp":17.12,"level":1,"need":85},
 {"foe_damage":1.4606300544,"foe_health":1.5,"kill_xp":32.0,"level":5,"need":892},
 {"foe_damage":2.0716751616,"foe_health":2.2,"kill_xp":56.0,"level":10,"need":3301},
-{"foe_damage":2.620554768,"foe_health":3.2,"kill_xp":86.0,"level":15,"need":7979},
-{"foe_damage":3.2498509824,"foe_health":5.6,"kill_xp":122.0,"level":20,"need":15781},
-{"foe_damage":4.4448953472,"foe_health":13.5,"kill_xp":212.0,"level":30,"need":44680},
-{"foe_damage":5.813776384,"foe_health":27.0,"kill_xp":326.0,"level":40,"need":98828},
-{"foe_damage":7.2371772672,"foe_health":44.0,"kill_xp":464.0,"level":50,"need":188641},
-{"foe_damage":8.7630326784,"foe_health":66.0,"kill_xp":626.0,"level":60,"need":326117},
-{"foe_damage":10.3690187776,"foe_health":122.0,"kill_xp":812.0,"level":70,"need":524840},
-{"foe_damage":12.0288949248,"foe_health":195.0,"kill_xp":1022.0,"level":80,"need":799975},
-{"foe_damage":14.1238787904,"foe_health":320.0,"kill_xp":1256.0,"level":90,"need":1168274},
-{"foe_damage":16.36784128,"foe_health":470.0,"kill_xp":1514.0,"level":100,"need":1648072}
+{"foe_damage":2.6593778016,"foe_health":3.2,"kill_xp":86.0,"level":15,"need":7979},
+{"foe_damage":3.3440495616,"foe_health":5.6,"kill_xp":122.0,"level":20,"need":15781},
+{"foe_damage":4.7600185248,"foe_health":13.5,"kill_xp":212.0,"level":30,"need":44680},
+{"foe_damage":6.484596736,"foe_health":27.0,"kill_xp":326.0,"level":40,"need":98828},
+{"foe_damage":8.3752817568,"foe_health":44.0,"kill_xp":464.0,"level":50,"need":188641},
+{"foe_damage":10.5453444096,"foe_health":66.0,"kill_xp":626.0,"level":60,"need":326117},
+{"foe_damage":12.6835318976,"foe_health":122.0,"kill_xp":812.0,"level":70,"need":524840},
+{"foe_damage":14.9793785856,"foe_health":195.0,"kill_xp":1022.0,"level":80,"need":799975},
+{"foe_damage":17.6205672288,"foe_health":320.0,"kill_xp":1256.0,"level":90,"need":1168274},
+{"foe_damage":20.4598016,"foe_health":470.0,"kill_xp":1514.0,"level":100,"need":1648072}
 ],
 "combos":[
 {"a":"warrior","b":"tank","name":"Hammer and Anvil","words":"stuns"},
